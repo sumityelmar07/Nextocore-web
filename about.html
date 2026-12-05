@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us &amp; Our Work — Nextocore</title>
+  <meta
+    name="description"
+    content="Learn about Nextocore's mission, dual focus on custom client projects and proprietary software products, and explore our work and case studies."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("nextocore-theme-v2");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="55%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+            <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+            <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+          </svg>
+        </span>
+        <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="about.html" class="nav-link active">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch between Dark and Light mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">
+          Start a Project
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 10h10M11 6l4 4-4 4"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="services.html" class="mobile-link">Client Services</a>
+      <a href="products.html" class="mobile-link">Our Products</a>
+      <a href="process.html" class="mobile-link">Engineering Process</a>
+      <a href="about.html" class="mobile-link active">About Us</a>
+      <a href="contact.html" class="mobile-link">Contact Us</a>
+      <a href="contact.html" class="btn btn-primary mobile-cta">Book a Discovery Call</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-breadcrumb mono-label">
+          <a href="index.html">Home</a> <span>/</span> <span>About Us</span>
+        </div>
+        <h1 class="page-hero-title">About Nextocore &amp; Our Work</h1>
+        <p class="page-hero-desc">
+          We are an IT and software engineering company built around two clear missions: delivering dependable custom software for clients and creating our own software products.
+        </p>
+      </div>
+    </section>
+
+    <!-- Company Story & Core Principles -->
+    <section class="section">
+      <div class="container about-story-grid">
+        <div class="about-story-text reveal">
+          <span class="section-eyebrow mono-label">WHO WE ARE</span>
+          <h2 class="section-title">A software team with a product-builder mindset.</h2>
+          <p>
+            <strong>Nextocore</strong> was founded to solve a common problem businesses face when hiring IT partners: too many agencies ship code and disappear without caring how the product performs in the real world.
+          </p>
+          <p>
+            Because we also build, launch, and support our own software products, we bring founder-level ownership to every client project—focusing on clean user experience, fast performance, strong cloud security, and maintainable code.
+          </p>
+          <p>
+            Today our team focuses on four core services—Web &amp; SaaS platforms, Mobile Apps, Cloud &amp; Cybersecurity, and UI/UX Design—while actively researching applied AI and automation for our next chapter.
+          </p>
+        </div>
+
+        <div class="about-highlights reveal" data-delay="80">
+          <div class="about-stat-box">
+            <strong>2 Tracks</strong>
+            <span>Client project delivery &amp; in-house software products</span>
+          </div>
+          <div class="about-stat-box">
+            <strong>100% IP</strong>
+            <span>Full source code &amp; asset ownership for every client</span>
+          </div>
+          <div class="about-stat-box">
+            <strong>2-Week</strong>
+            <span>Sprint demos so you always see real working progress</span>
+          </div>
+          <div class="about-stat-box">
+            <strong>&lt; 24h</strong>
+            <span>Direct response from engineering leads, zero middlemen</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Work & Case Studies -->
+    <section class="section section-alt" id="case-studies">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow mono-label">OUR WORK &amp; CASE STUDIES</span>
+          <h2 class="section-title">How we solve real business problems.</h2>
+          <p class="section-desc">
+            Sample architecture and delivery case studies showcasing how Nextocore approaches web platforms, mobile applications, and cloud modernization.
+          </p>
+        </div>
+
+        <div class="case-studies-grid">
+          <!-- Case Study 1 -->
+          <article class="case-card reveal">
+            <div class="case-top">
+              <span class="case-tag">Web &amp; SaaS Platform</span>
+              <span class="mono-label muted-label">CASE 01</span>
+            </div>
+            <h3>FinLedger Client Billing Portal</h3>
+            <div class="case-block">
+              <span class="mono-label">THE CHALLENGE</span>
+              <p>A growing services firm managed invoices, onboarding docs, and client approvals across spreadsheets and email threads.</p>
+            </div>
+            <div class="case-block">
+              <span class="mono-label">WHAT NEXTOCORE BUILT</span>
+              <p>A multi-tenant web portal with role-based logins, automated invoice tracking, and real-time project status updates.</p>
+            </div>
+            <div class="case-outcome">✓ Cut client onboarding time by 60% and centralized billing</div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="case-card reveal" data-delay="80">
+            <div class="case-top">
+              <span class="case-tag">Mobile App (iOS &amp; Android)</span>
+              <span class="mono-label muted-label">CASE 02</span>
+            </div>
+            <h3>FleetGo Field Operations App</h3>
+            <div class="case-block">
+              <span class="mono-label">THE CHALLENGE</span>
+              <p>Field technicians lost updates in low-connectivity zones and had to re-enter job logs manually back at the office.</p>
+            </div>
+            <div class="case-block">
+              <span class="mono-label">WHAT NEXTOCORE BUILT</span>
+              <p>An offline-first cross-platform mobile app with photo capture, instant sync when back online, and manager dashboards.</p>
+            </div>
+            <div class="case-outcome">✓ Eliminated paper logs and synced 100% of field jobs live</div>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article class="case-card reveal" data-delay="160">
+            <div class="case-top">
+              <span class="case-tag">Cloud, DevOps &amp; UI/UX</span>
+              <span class="mono-label muted-label">CASE 03</span>
+            </div>
+            <h3>CloudShield SaaS Modernization</h3>
+            <div class="case-block">
+              <span class="mono-label">THE CHALLENGE</span>
+              <p>An existing B2B platform suffered slow page loads, manual server deployments, and an outdated user interface.</p>
+            </div>
+            <div class="case-block">
+              <span class="mono-label">WHAT NEXTOCORE BUILT</span>
+              <p>Redesigned UI/UX component system, automated CI/CD Docker pipelines, and hardened cloud infrastructure with monitoring.</p>
+            </div>
+            <div class="case-outcome">✓ Achieved zero-downtime releases and 2.5× faster load speeds</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="section-eyebrow mono-label">WORK WITH NEXTOCORE</span>
+            <h2>Ready to start your project or explore our products?</h2>
+            <p>Tell us what you want to build or request a walkthrough of Nextocore's software suite.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="services.html" class="btn btn-secondary btn-lg">Explore Services</a>
+            <a href="contact.html" class="btn btn-primary btn-lg">Contact Nextocore →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+              <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+              <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+            </svg>
+          </span>
+          <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+        </a>
+        <p>Engineering custom software for ambitious teams and building our own proprietary product ecosystem.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Client Services</h4>
+        <a href="services.html">Web &amp; SaaS Platforms</a>
+        <a href="services.html">Mobile Apps (iOS &amp; Android)</a>
+        <a href="services.html">Cloud, DevOps &amp; Security</a>
+        <a href="services.html">UI/UX &amp; Product Design</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company &amp; Lab</h4>
+        <a href="about.html">About Us &amp; Our Work</a>
+        <a href="products.html">Our Products</a>
+        <a href="process.html">Engineering Process</a>
+        <a href="contact.html?mode=product">Request Product Demo</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="mailto:dgtakale@gmail.com">dgtakale@gmail.com</a>
+        <a href="mailto:sumityelmar734@gmail.com">sumityelmar734@gmail.com</a>
+        <a href="tel:7709091013">7709091013</a>
+        <a href="tel:9604032236">9604032236</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> Nextocore. All rights reserved.</span>
+      <span class="mono-label">ENGINEERED FOR PERFORMANCE &amp; SCALE</span>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

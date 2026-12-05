@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nextocore — Custom Software Engineering &amp; Proprietary SaaS Products</title>
+  <meta
+    name="description"
+    content="Nextocore is an IT &amp; software engineering company delivering custom web, mobile, cloud, and UI/UX solutions for global clients while building flagship proprietary software products."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("nextocore-theme-v2");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="55%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+            <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+            <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+          </svg>
+        </span>
+        <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch between Dark and Light mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">
+          Start a Project
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 10h10M11 6l4 4-4 4"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-link active">Home</a>
+      <a href="services.html" class="mobile-link">Client Services</a>
+      <a href="products.html" class="mobile-link">Our Products</a>
+      <a href="process.html" class="mobile-link">Engineering Process</a>
+      <a href="about.html" class="mobile-link">About Us</a>
+      <a href="contact.html" class="mobile-link">Contact Us</a>
+      <a href="contact.html" class="btn btn-primary mobile-cta">Book a Discovery Call</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Centered Editorial Hero -->
+    <section class="hero-centered">
+      <canvas id="hero-mesh" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-centered-inner">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span class="mono-label">IT SERVICES &amp; SOFTWARE PRODUCTS COMPANY</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="gradient-text">Custom Software</span> for Your Business. Ready-Made <span class="gradient-text">Products</span> for Your Team.
+        </h1>
+
+        <p class="hero-subtitle">
+          Hire <strong>Nextocore</strong> to build your website, mobile app, or cloud platform—or explore ready-to-use software products built and sold directly by our team.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="contact.html" class="btn btn-primary btn-lg">
+            Hire Us for a Project
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 10h10M11 6l4 4-4 4"></path>
+            </svg>
+          </a>
+          <a href="products.html" class="btn btn-secondary btn-lg">
+            Explore Our Products
+          </a>
+        </div>
+
+        <div class="hero-trust-bar">
+          <span class="trust-bar-item"><span class="trust-bar-check">✓</span> 100% Client IP Ownership</span>
+          <span class="trust-bar-item"><span class="trust-bar-check">✓</span> 2-Week Sprint Demos</span>
+          <span class="trust-bar-item"><span class="trust-bar-check">✓</span> Web, Mobile, Cloud &amp; UI/UX</span>
+          <span class="trust-bar-item"><span class="trust-bar-check">✓</span> &lt; 24h Engineering Response</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modern Bento Grid Showcase -->
+    <section class="bento-section">
+      <div class="container">
+        <div class="bento-grid">
+          <!-- Tile 1: Client Services (Span 7) -->
+          <article class="bento-card bento-span-7">
+            <div class="bento-head">
+              <span class="mono-label product-category">01 · HIRE NEXTOCORE</span>
+              <span class="chip chip-indigo">Accepting Projects</span>
+            </div>
+            <div>
+              <h2>Custom Software Engineering</h2>
+              <p class="bento-desc">
+                We take on external IT and software projects end-to-end—from interface design to production launch.
+              </p>
+            </div>
+            <div class="bento-mini-grid">
+              <a href="services.html" class="bento-mini-item">
+                <strong>Web &amp; SaaS Platforms</strong>
+                <span>Custom portals, dashboards &amp; APIs</span>
+              </a>
+              <a href="services.html" class="bento-mini-item">
+                <strong>Mobile Apps (iOS &amp; Android)</strong>
+                <span>Fast cross-platform &amp; native apps</span>
+              </a>
+              <a href="services.html" class="bento-mini-item">
+                <strong>Cloud, DevOps &amp; Security</strong>
+                <span>Reliable hosting, CI/CD &amp; protection</span>
+              </a>
+              <a href="services.html" class="bento-mini-item">
+                <strong>UI/UX &amp; Product Design</strong>
+                <span>Clean screens &amp; design systems</span>
+              </a>
+            </div>
+            <a href="services.html" class="bento-footer-link">Explore All Client Services →</a>
+          </article>
+
+          <!-- Tile 2: Own Products Interactive Spotlight (Span 5) -->
+          <article class="bento-card bento-span-5 bento-accent">
+            <div class="bento-head">
+              <span class="mono-label product-category">02 · OUR PRODUCTS</span>
+              <span class="chip chip-cyan">Ready to License</span>
+            </div>
+            <div>
+              <h2>Software Built &amp; Sold by Us</h2>
+              <p class="bento-desc">Switch between our flagship software products below.</p>
+            </div>
+
+            <div class="bento-product-tabs" id="bento-product-tabs" role="tablist" aria-label="Featured Nextocore Products"></div>
+
+            <div class="bento-product-stage" id="bento-product-stage"></div>
+
+            <a href="products.html" class="bento-footer-link">Browse Full Product Catalog →</a>
+          </article>
+
+          <!-- Tile 3: Featured Case Study (Span 4) -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-head">
+              <span class="mono-label product-category">OUR WORK</span>
+              <span class="mono-label muted-label">CASE STUDY</span>
+            </div>
+            <h3>FinLedger Billing Portal</h3>
+            <p class="bento-desc">
+              Unified client onboarding, approvals, and recurring invoicing into one clean multi-tenant web app.
+            </p>
+            <div class="bento-metric-callout">
+              <strong>60% Faster</strong>
+              <span>Client onboarding &amp; billing turnaround</span>
+            </div>
+            <a href="about.html#case-studies" class="bento-footer-link">View All Case Studies →</a>
+          </article>
+
+          <!-- Tile 4: 4-Step Process (Span 4) -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-head">
+              <span class="mono-label product-category">HOW WE DELIVER</span>
+              <span class="mono-label muted-label">PROCESS</span>
+            </div>
+            <h3>Predictable 4-Step Workflow</h3>
+            <p class="bento-desc">
+              No black-box coding—see working progress every two weeks from blueprint to launch.
+            </p>
+            <div class="bento-steps-mini">
+              <div class="bento-step-pill"><span>01</span> Discovery</div>
+              <div class="bento-step-pill"><span>02</span> UI/UX Design</div>
+              <div class="bento-step-pill"><span>03</span> 2-Wk Sprints</div>
+              <div class="bento-step-pill"><span>04</span> Cloud Launch</div>
+            </div>
+            <a href="process.html" class="bento-footer-link">See Our Full Process →</a>
+          </article>
+
+          <!-- Tile 5: About & R&D Horizon (Span 4) -->
+          <article class="bento-card bento-span-4">
+            <div class="bento-head">
+              <span class="mono-label product-category">ABOUT NEXTOCORE</span>
+              <span class="mono-label muted-label">ROADMAP</span>
+            </div>
+            <h3>Product-Minded DNA</h3>
+            <p class="bento-desc">
+              Because we build and ship our own products, we engineer your client project with founder-level care—with AI &amp; Automation R&amp;D next on our horizon.
+            </p>
+            <a href="about.html" class="bento-footer-link">Read Our Story →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <span class="section-eyebrow mono-label">READY TO START?</span>
+            <h2>Have a project to build or want a product demo?</h2>
+            <p>Reach out to our engineering leads and get a response within 24 hours.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="about.html" class="btn btn-secondary btn-lg">About Us &amp; Work</a>
+            <a href="contact.html" class="btn btn-primary btn-lg">Contact Nextocore →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+              <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+              <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+            </svg>
+          </span>
+          <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+        </a>
+        <p>
+          Engineering custom software for ambitious teams and building our own proprietary product ecosystem.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Client Services</h4>
+        <a href="services.html">Web &amp; SaaS Platforms</a>
+        <a href="services.html">Mobile Apps (iOS &amp; Android)</a>
+        <a href="services.html">Cloud, DevOps &amp; Security</a>
+        <a href="services.html">UI/UX &amp; Product Design</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company &amp; Lab</h4>
+        <a href="about.html">About Us &amp; Our Work</a>
+        <a href="products.html">Our Products</a>
+        <a href="process.html">Engineering Process</a>
+        <a href="contact.html?mode=product">Request Product Demo</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="mailto:dgtakale@gmail.com">dgtakale@gmail.com</a>
+        <a href="mailto:sumityelmar734@gmail.com">sumityelmar734@gmail.com</a>
+        <a href="tel:7709091013">7709091013</a>
+        <a href="tel:9604032236">9604032236</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> Nextocore. All rights reserved.</span>
+      <span class="mono-label">ENGINEERED FOR PERFORMANCE &amp; SCALE</span>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

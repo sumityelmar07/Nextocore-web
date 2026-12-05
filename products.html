@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Nextocore Product Lab</title>
+  <meta
+    name="description"
+    content="Explore Nextocore's proprietary SaaS platforms, developer tools, and business software suites."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("nextocore-theme-v2");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="55%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+            <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+            <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+          </svg>
+        </span>
+        <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link active">Products</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch between Dark and Light mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">
+          Start a Project
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 10h10M11 6l4 4-4 4"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="services.html" class="mobile-link">Client Services</a>
+      <a href="products.html" class="mobile-link active">Our Products</a>
+      <a href="process.html" class="mobile-link">Engineering Process</a>
+      <a href="about.html" class="mobile-link">About Us</a>
+      <a href="contact.html" class="mobile-link">Contact Us</a>
+      <a href="contact.html" class="btn btn-primary mobile-cta">Book a Discovery Call</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-breadcrumb mono-label">
+          <a href="index.html">Home</a> <span>/</span> <span>Products</span>
+        </div>
+        <h1 class="page-hero-title">Software Products Built &amp; Sold by Nextocore</h1>
+        <p class="page-hero-desc">
+          Alongside building custom client projects, we create and sell our own ready-to-use SaaS, developer, and business software products.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow mono-label">PROPRIETARY SOFTWARE SUITE</span>
+            <h2 class="section-title">Explore Our Products</h2>
+          </div>
+
+          <div class="filter-pills" id="product-filters" role="group" aria-label="Filter products by category">
+            <button type="button" class="filter-pill active" data-filter="all">All Products</button>
+            <button type="button" class="filter-pill" data-filter="saas">SaaS Platforms</button>
+            <button type="button" class="filter-pill" data-filter="devtools">Developer Tools</button>
+            <button type="button" class="filter-pill" data-filter="suite">Business Suite</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+
+        <div class="products-footer-note reveal">
+          <div>
+            <strong>Launching a custom deployment or looking for enterprise licensing?</strong>
+            <span>Every Nextocore product supports dedicated cloud hosting, SSO, and tailored onboarding.</span>
+          </div>
+          <a href="contact.html?mode=product" class="btn btn-secondary">Request Product Demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+              <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+              <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+            </svg>
+          </span>
+          <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+        </a>
+        <p>Engineering custom software for ambitious teams and building our own proprietary product ecosystem.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Client Services</h4>
+        <a href="services.html">Web &amp; SaaS Platforms</a>
+        <a href="services.html">Mobile Apps (iOS &amp; Android)</a>
+        <a href="services.html">Cloud, DevOps &amp; Security</a>
+        <a href="services.html">UI/UX &amp; Product Design</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company &amp; Lab</h4>
+        <a href="about.html">About Us &amp; Our Work</a>
+        <a href="products.html">Our Products</a>
+        <a href="process.html">Engineering Process</a>
+        <a href="contact.html?mode=product">Request Product Demo</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="mailto:dgtakale@gmail.com">dgtakale@gmail.com</a>
+        <a href="mailto:sumityelmar734@gmail.com">sumityelmar734@gmail.com</a>
+        <a href="tel:7709091013">7709091013</a>
+        <a href="tel:9604032236">9604032236</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> Nextocore. All rights reserved.</span>
+      <span class="mono-label">ENGINEERED FOR PERFORMANCE &amp; SCALE</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Product Details Modal -->
+  <div class="modal-backdrop" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close product modal">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

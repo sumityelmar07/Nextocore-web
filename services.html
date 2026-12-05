@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Nextocore Custom Software Engineering</title>
+  <meta
+    name="description"
+    content="Explore Nextocore's client engineering services: Custom Web & SaaS, Mobile Apps, Cloud/DevOps & Cybersecurity, and UI/UX Product Design."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("nextocore-theme-v2");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="55%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+            <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+            <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+          </svg>
+        </span>
+        <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch between Dark and Light mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">
+          Start a Project
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 10h10M11 6l4 4-4 4"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="services.html" class="mobile-link active">Client Services</a>
+      <a href="products.html" class="mobile-link">Our Products</a>
+      <a href="process.html" class="mobile-link">Engineering Process</a>
+      <a href="about.html" class="mobile-link">About Us</a>
+      <a href="contact.html" class="mobile-link">Contact Us</a>
+      <a href="contact.html" class="btn btn-primary mobile-cta">Book a Discovery Call</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-breadcrumb mono-label">
+          <a href="index.html">Home</a> <span>/</span> <span>Services</span>
+        </div>
+        <h1 class="page-hero-title">Custom Software &amp; IT Services for Clients</h1>
+        <p class="page-hero-desc">
+          Hire Nextocore to build your project from scratch or upgrade your existing system—covering web &amp; SaaS, mobile apps, cloud security, and UI/UX design.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 18v3M8 9l-2 2 2 2M16 9l2 2-2 2M13 8l-2 6"></path>
+                </svg>
+              </div>
+              <span class="service-index mono-label">01</span>
+            </div>
+            <h3>Custom Web &amp; SaaS Development</h3>
+            <p>
+              High-speed web applications, multi-tenant SaaS platforms, customer portals, and resilient REST/GraphQL APIs engineered for clean scale.
+            </p>
+            <ul class="service-list">
+              <li>Full-stack SaaS architecture &amp; billing</li>
+              <li>Enterprise dashboards &amp; internal tools</li>
+              <li>API integrations &amp; legacy modernization</li>
+            </ul>
+            <a href="contact.html?service=Custom%20Web%20%26%20SaaS%20Development" class="service-link">
+              Discuss a Web Project <span>→</span>
+            </a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal" data-delay="80">
+            <div class="service-top">
+              <div class="service-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
+                  <path d="M10 18h4M9 6h6"></path>
+                </svg>
+              </div>
+              <span class="service-index mono-label">02</span>
+            </div>
+            <h3>Mobile Apps (iOS &amp; Android)</h3>
+            <p>
+              Smooth, responsive native and cross-platform mobile apps built for retention, offline reliability, and seamless App Store &amp; Play Store deployment.
+            </p>
+            <ul class="service-list">
+              <li>Cross-platform Flutter &amp; React Native</li>
+              <li>Real-time sync, push &amp; biometric auth</li>
+              <li>End-to-end store release management</li>
+            </ul>
+            <a href="contact.html?service=Mobile%20Apps%20(iOS%20%26%20Android)" class="service-link">
+              Discuss a Mobile App <span>→</span>
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal" data-delay="160">
+            <div class="service-top">
+              <div class="service-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <span class="service-index mono-label">03</span>
+            </div>
+            <h3>Cloud, DevOps &amp; Cybersecurity</h3>
+            <p>
+              Automated deployment pipelines, scalable cloud infrastructure, observability, and security-first hardening so your systems stay fast and protected.
+            </p>
+            <ul class="service-list">
+              <li>AWS, Azure &amp; GCP infrastructure-as-code</li>
+              <li>CI/CD automation, Docker &amp; Kubernetes</li>
+              <li>Security audits, RBAC &amp; zero-downtime ops</li>
+            </ul>
+            <a href="contact.html?service=Cloud%2C%20DevOps%20%26%20Cybersecurity" class="service-link">
+              Discuss Cloud &amp; Security <span>→</span>
+            </a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal" data-delay="240">
+            <div class="service-top">
+              <div class="service-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path>
+                  <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path>
+                </svg>
+              </div>
+              <span class="service-index mono-label">04</span>
+            </div>
+            <h3>UI/UX &amp; Product Design</h3>
+            <p>
+              Conversion-focused interfaces, interactive Figma prototypes, and scalable design systems that make complex software feel effortless.
+            </p>
+            <ul class="service-list">
+              <li>User flows, wireframes &amp; UX research</li>
+              <li>Interactive high-fidelity prototypes</li>
+              <li>Tokenized design systems for dev handoff</li>
+            </ul>
+            <a href="contact.html?service=UI%2FUX%20%26%20Product%20Design" class="service-link">
+              Discuss Product Design <span>→</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="roadmap-banner reveal">
+          <div class="roadmap-badge mono-label">NEXTOCORE R&amp;D ROADMAP</div>
+          <p>
+            <strong>Upcoming Practice — AI, Automation &amp; Data Engineering:</strong> We are actively researching applied AI workflows and data pipelines for future expansion while focusing 100% of client delivery on our four core engineering pillars today.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="section-eyebrow mono-label">NEXT STEP</span>
+            <h2>See our case studies or start your project today.</h2>
+            <p>Explore examples of our work and engineering process, or send us your project requirements directly.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="about.html#case-studies" class="btn btn-primary btn-lg">View Case Studies →</a>
+            <a href="process.html" class="btn btn-secondary btn-lg">See How We Build</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" aria-label="Nextocore Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="36" height="36" rx="10" class="logo-bg" />
+              <path d="M12 28V12L28 28V12" stroke="url(#logoGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="12" cy="12" r="2.2" fill="#22d3ee" />
+              <circle cx="28" cy="28" r="2.2" fill="#6366f1" />
+            </svg>
+          </span>
+          <span class="brand-text">Nexto<span class="brand-accent">core</span></span>
+        </a>
+        <p>Engineering custom software for ambitious teams and building our own proprietary product ecosystem.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Client Services</h4>
+        <a href="services.html">Web &amp; SaaS Platforms</a>
+        <a href="services.html">Mobile Apps (iOS &amp; Android)</a>
+        <a href="services.html">Cloud, DevOps &amp; Security</a>
+        <a href="services.html">UI/UX &amp; Product Design</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company &amp; Lab</h4>
+        <a href="about.html">About Us &amp; Our Work</a>
+        <a href="products.html">Our Products</a>
+        <a href="process.html">Engineering Process</a>
+        <a href="contact.html?mode=product">Request Product Demo</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="mailto:dgtakale@gmail.com">dgtakale@gmail.com</a>
+        <a href="mailto:sumityelmar734@gmail.com">sumityelmar734@gmail.com</a>
+        <a href="tel:7709091013">7709091013</a>
+        <a href="tel:9604032236">9604032236</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> Nextocore. All rights reserved.</span>
+      <span class="mono-label">ENGINEERED FOR PERFORMANCE &amp; SCALE</span>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
